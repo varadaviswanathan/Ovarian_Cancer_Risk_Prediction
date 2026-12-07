@@ -1,0 +1,5 @@
+app.py
+app12.py
+__pycache__/
+.venv/
+*.pyc
